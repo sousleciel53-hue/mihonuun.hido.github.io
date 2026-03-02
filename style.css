@@ -1,0 +1,180 @@
+/* =====================
+   全体設定
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("background.png");
+  background-repeat: repeat;
+  background-size: auto;
+  color: #2c2c2c;
+  font-family: "游明朝", "Yu Mincho", serif;
+  line-height: 1.8;
+}
+
+.hidden {
+  display: none;
+}
+
+
+/* =====================
+   学生証エリア
+===================== */
+#profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+.id-card {
+  position: relative;
+  width: 400px;
+}
+
+.id-card img.card-bg {
+  width: 100%;
+}
+
+.id-card .card-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.name {
+  font-size: 24px;
+  letter-spacing: 0.2em;
+}
+
+.detail {
+  font-size: 14px;
+  cursor: pointer;
+  margin: 8px 0;
+}
+
+.detail:hover {
+  color: #888888;
+}
+
+.hover-text {
+  display: block;
+  font-size: 12px;
+  color: #555555;
+  margin-top: 4px;
+}
+
+
+/* =====================
+   日記帳エリア
+===================== */
+#diary {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 80px 40px;
+}
+
+.diary-book {
+  cursor: pointer;
+}
+
+.diary-img {
+  height: 200px;
+  width: auto;
+  transition: transform 0.3s ease;
+}
+
+.diary-img:hover {
+  transform: translateY(-8px);
+}
+
+
+/* =====================
+   モーダル
+===================== */
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #f8f7f4;
+  padding: 40px;
+  text-align: center;
+  width: 360px;
+}
+
+.modal-content button {
+  cursor: pointer;
+  margin: 20px 8px 0 8px;
+  padding: 8px 24px;
+  font-family: "游明朝", "Yu Mincho", serif;
+  font-size: 14px;
+  border: 1px solid #2c2c2c;
+  background-color: transparent;
+}
+
+#modal-yes:hover {
+  background-color: #2c2c2c;
+  color: #f8f7f4;
+}
+
+#modal-no:hover {
+  background-color: #2c2c2c;
+  color: #f8f7f4;
+}
+
+
+/* =====================
+   ドット立ち絵エリア
+===================== */
+#dot-character {
+  position: fixed;
+  bottom: 0;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#dot-img {
+  width: 80px;
+  cursor: pointer;
+}
+
+#speech-bubble {
+  position: relative;
+  width: 200px;
+  margin-bottom: 8px;
+}
+
+#speech-bubble img.bubble-bg {
+  width: 100%;
+}
+
+#bubble-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  text-align: center;
+  width: 80%;
+  font-family: "お好みのフォント", sans-serif; /* ここを変更してください */
+}

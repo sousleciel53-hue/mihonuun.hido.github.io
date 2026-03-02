@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="日渡くんのお部屋です">
+    <title>日渡千早</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <!-- 学生証エリア -->
+    <section id="profile">
+      <div class="id-card">
+        <img src="character.png" alt="キャラクター画像">
+        <p class="name">日渡千早</p>
+        <div class="detail" data-hover="2004/2/28／誕生花：〇〇／誕生石：〇〇">2/28</div>
+        <div class="detail" data-hover="詳細情報...">???cm</div>
+        <div class="detail" data-hover="詳細情報...">麦チョコ</div>
+      </div>
+    </section>
+    <!-- /学生証エリア -->
+
+    <!-- 日記帳エリア -->
+    <section id="diary">
+      <article class="diary-book">
+        <img src="diary-a.png" alt="星の吸血鬼にさよならを" class="diary-img">
+      </article>
+    </section>
+    <!-- /日記帳エリア -->
+
+    <!-- ネタバレ警告モーダル -->
+    <div id="modal" class="hidden">
+      <div class="modal-content">
+        <p>シナリオ感想のふせったーへ移動します。</p>
+        <p>シナリオのネタバレを含みますがよろしいですか？</p>
+        <button id="modal-yes">はい</button>
+        <button id="modal-no">もどる</button>
+      </div>
+    </div>
+    <!-- /ネタバレ警告モーダル -->
+
+    <!-- ドット立ち絵エリア -->
+   <footer id="dot-character">
+  <div id="speech-bubble" class="hidden">
+    <img src="bubble-bg.png" alt="" class="bubble-bg">
+    <p id="bubble-text"></p>
+  </div>
+  <img src="dot-normal.png" alt="ドット立ち絵" id="dot-img">
+</footer>
+    <!-- /ドット立ち絵エリア -->
+
+    <script src="script.js"></script>
+
+  </body>
+
+</html>
